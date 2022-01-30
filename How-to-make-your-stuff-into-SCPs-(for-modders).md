@@ -50,7 +50,7 @@ Here is what can go in the risk class field:
 
 ## containmentTier
 
-This integer value from **0** to **2** is used differently for inanimate vs animate ('thing' vs 'pawn') SCPs.
+This integer value from **0** to **3** is used differently for inanimate vs animate ('thing' vs 'pawn') SCPs.
 
 They don't directly correlate to the containment class field, but they are similar.
 
@@ -58,7 +58,9 @@ For inanimate SCPs, **0** is for SCPs who can be contained using (Vanilla) RimWo
 
 For animate SCPs, it determines what tier of wall can contain it, but also determines whether it's physically capable of breaking out. For example, SCP-529 needs a **0** because they probably couldn't dig through a steel wall any time ever, let alone vanilla/modded RimWorld walls. SCP-3199 needs a **2** since it can melt concrete with it's acid. See the Creatures section below for more info.
 
-Setting this value higher than 2 doesn't do anything yet.
+3 indicates they can't really be contained, though it's more of a work-in-progress value at this time.
+
+Setting this value higher than 3 doesn't do anything yet.
 
 # Artifacts, Weapons, Clothing
 
