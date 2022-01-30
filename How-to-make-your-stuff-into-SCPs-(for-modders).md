@@ -93,6 +93,8 @@ Continuing from above, there are several things (still being added every update 
 
 `<willManhuntAfterBreach>` defaults to **false**. With a value of **true**, it makes this pawn have a manhunter mental break when they manage to get outside of the player's colony. If left on false, it will try to leave the map instead. Typically when they are shot at, they will go manhunter depending on their normal manhunter chance, aka `<manhunterOnDamageChance>`, which will stop the containment breach mental break and not have this activate.
 
+`<isTranqable>` defaults to **true**. With a value of **false**, this creature cannot be tranquilized. This is for non-biological SCPs (i.e. SCP-250), SCPs that have specific effects that say they can't be (i.e. SCP-3033), etc.
+
 ## ThinkTree
 
 Your creature will need to use the custom think tree `SCR_SCPAI` in order to properly breach containment (under low food scenarios). Here's how it's used in the thing's ThingDef:
