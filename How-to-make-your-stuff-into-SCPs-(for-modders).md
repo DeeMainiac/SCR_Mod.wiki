@@ -62,23 +62,6 @@ For animate SCPs, it determines what tier of wall can contain it, but also deter
 
 Setting this value higher than 3 doesn't do anything yet.
 
-# Artifacts, Weapons, Clothing
-
-These need `thingCategories` to ensure they can be added to containment devices. Here's a few categories that I hope are self-explanatory:
-
-`SCPWeapons`
-`SCPObjects`
-`SCPMeat`
-`SCPApparel`
-
-Here's how they're used in the thing's ThingDef:
-
-		<thingCategories>
-			<li>SCPObjects</li>
-		</thingCategories>
-
-You can find the rest of them in [ThingCategories,](https://github.com/DeeMainiac/SCR_Mod/blob/main/1.3/Defs/ThingCategoryDefs/ThingCategories.xml) but there really aren't many other relevant ones there.
-
 # Creatures & Pawns
 
 NOTE: Humanlike pawn-based SCPs are untested and I personally haven't done them yet. By default, they are imprisoned via the Vanilla imprisonment system. 
@@ -104,4 +87,23 @@ Your creature will need to use the custom think tree `SCR_SCPAI` in order to pro
     </race>
 
 If you have a custom think tree already and don't want to use this one, I copied the vanilla animal think tree and replaced the "try to escape via digging" node(s) with a containment breach one for this mod. Check it out over [here.](https://github.com/DeeMainiac/SCR_Mod/blob/main/1.3/Defs/ThinkTreeDefs/SCR_SCPAI.xml)
+
+
+
+# Artifacts, Weapons, Clothing, etc (everything else really)
+
+These need `thingCategories` to ensure they can be added to containment devices. Here's a few categories that I hope are self-explanatory:
+
+`SCPWeapons`
+`SCPObjects`
+`SCPMeat`
+`SCPApparel`
+
+Here's how they're used in the thing's ThingDef:
+
+		<thingCategories>
+			<li>SCPObjects</li>
+		</thingCategories>
+
+You can find the rest of them in [ThingCategories,](https://github.com/DeeMainiac/SCR_Mod/blob/main/1.3/Defs/ThingCategoryDefs/ThingCategories.xml) but there really aren't many other relevant ones there.
 
