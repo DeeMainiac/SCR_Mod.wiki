@@ -1,51 +1,79 @@
-Pictures and brief descriptions coming soon.
-
 # Creatures
+
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP131.png)
 
 SCP-131 (The "Eye Pods") **NEW!** 
 
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP250.png)
+
 SCP-250 (Most of an Allosaurus)
+
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP529.png)
 
 SCP-529 (Josie the Half-Cat)
 
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP3199.png)
+
 SCP-3199 (Humans, Refuted)
 
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP5185.png)
+
 SCP-5185 (fine spiders by dado)
+
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP5893.png)
 
 SCP-5893 (Ignitive Stygimolochs)
 
 # Objects/Artifacts
 
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP113.png)
+
 SCP-113 (The Gender-Switcher)
+
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP475.png)
 
 SCP-475 (Soap of a Pope)
 
 # Weapons
 
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP127.png)
+
 SCP-127 (The Living Gun)
+
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP572.png)
 
 SCP-572 (Katana of Apparent Invincibility)
 
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/Lunch.gif)
+
 SCP-3118 (Lunch Gun)
 
-
-
 # Prosthetics/Implants
+
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP3033.png)
 
 SCP-3033 (1 and 2) (A Human Weapon)
 
 # Buildings
 
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP762.png)
+
 SCP-762 (Immortal Iron Maiden)
 
 # Clothing/Equipment
+
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP262.png)
 
 SCP-262 (A Coat of Many Arms)
 
 # Diseases/Illnesses
 
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP1797.png)
+
 SCP-1797 (Kitten Flu)
 
 # Factions
+
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/Textures/World/WorldObjects/Expanding/ChaosInsurgency.png)
 
 Chaos Insurgency
