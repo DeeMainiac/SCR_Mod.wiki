@@ -44,6 +44,10 @@ SCP-127 (The Living Gun)
 
 SCP-572 (Katana of Apparent Invincibility)
 
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP1905.png)
+
+SCP-1905 (Dino Hunter Model 6) **NEW!**
+
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/Lunch.gif)
 
 SCP-3118 (Lunch Gun)
