@@ -58,7 +58,7 @@ SCP-3118 (Lunch Gun)
 
 SCP-3033 (1 and 2) (A Human Weapon)
 
-# Buildings
+# Buildings/Furniture
 
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP762.png)
 
