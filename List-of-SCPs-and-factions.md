@@ -2,7 +2,7 @@
 
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP131.png)
 
-SCP-131 (The "Eye Pods") **NEW!** 
+SCP-131 (The "Eye Pods") 
 
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP250.png)
 
@@ -63,6 +63,10 @@ SCP-3033 (1 and 2) (A Human Weapon)
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP762.png)
 
 SCP-762 (Immortal Iron Maiden)
+
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP2228.png)
+
+SCP-2228 (Foundation Playsets) **NEW!**
 
 # Clothing/Equipment
 
