@@ -78,6 +78,8 @@ Continuing from above, there are several things (still being added every update 
 
 `<isTranqable>` defaults to **true**. With a value of **false**, this creature cannot be tranquilized. This is for non-biological SCPs (i.e. SCP-250), SCPs that have specific effects that say they can't be (i.e. SCP-3033), etc.
 
+`<hatesRoofs>`defaults to **false**. Doesn't do anything at the moment, but future updates will, when set to **true**, make this SCP more likely to break out of containment if under a roof (aka, doesn't like being inside).
+
 ## ThinkTree
 
 Your creature will need to use the custom think tree `SCR_SCPAI` in order to properly breach containment (under low food scenarios). Here's how it's used in the thing's ThingDef:
