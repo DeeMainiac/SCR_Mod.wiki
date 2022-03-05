@@ -2,7 +2,7 @@
 
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP111.png)
 
-SCP-111 (Dragon-Snails) **NEW**
+SCP-111 (Dragon-Snails) **NEW!**
 
 
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP131.png)
@@ -39,6 +39,10 @@ SCP-113 (The Gender-Switcher)
 
 SCP-475 (Soap of a Pope)
 
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCPES019.png)
+
+SCP-ES-019 (Apocalyptic Headphones) **NEW!**
+
 # Weapons
 
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP127.png)
@@ -71,7 +75,7 @@ SCP-762 (Immortal Iron Maiden)
 
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP2228.png)
 
-SCP-2228 (Foundation Playsets) **NEW!**
+SCP-2228 (Foundation Playsets)
 
 # Clothing/Equipment
 
@@ -90,3 +94,7 @@ SCP-1797 (Kitten Flu)
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/Textures/World/WorldObjects/Expanding/ChaosInsurgency.png)
 
 Chaos Insurgency
+
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/Textures/World/WorldObjects/Expanding/GlobalOccultCoalition.png)
+
+Global Occult Coalition **NEW!**
