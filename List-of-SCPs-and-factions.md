@@ -17,6 +17,10 @@ SCP-250 (Most of an Allosaurus)
 
 SCP-529 (Josie the Half-Cat)
 
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP1675.png)
+
+SCP-1675 (Goose Terminator) **NEW!**
+
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP3199.png)
 
 SCP-3199 (Humans, Refuted)
@@ -41,7 +45,7 @@ SCP-475 (Soap of a Pope)
 
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCPES019.png)
 
-SCP-ES-019 (Apocalyptic Headphones) **NEW!**
+SCP-ES-019 (Apocalyptic Headphones)
 
 # Weapons
 
