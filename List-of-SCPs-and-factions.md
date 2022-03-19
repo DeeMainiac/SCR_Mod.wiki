@@ -2,8 +2,7 @@
 
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP111.png)
 
-SCP-111 (Dragon-Snails) **NEW!**
-
+SCP-111 (Dragon-Snails)
 
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP131.png)
 
@@ -16,6 +15,10 @@ SCP-250 (Most of an Allosaurus)
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP529.png)
 
 SCP-529 (Josie the Half-Cat)
+
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP939.png)
+
+SCP-939 (With Many Voices) **NEW!**
 
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP1675.png)
 
