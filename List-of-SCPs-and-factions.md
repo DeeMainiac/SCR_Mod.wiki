@@ -22,7 +22,7 @@ SCP-939 (With Many Voices) **NEW!**
 
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP1675.png)
 
-SCP-1675 (Goose Terminator) **NEW!**
+SCP-1675 (Goose Terminator)
 
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP3199.png)
 
@@ -42,9 +42,17 @@ SCP-5893 (Ignitive Stygimolochs)
 
 SCP-113 (The Gender-Switcher)
 
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP173.png)
+
+SCP-173 (The Sculpture - The Original) **NEW!**
+
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP475.png)
 
 SCP-475 (Soap of a Pope)
+
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP1695.png)
+
+SCP-1695 (Circus Contraption) **NEW!**
 
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCPES019.png)
 
@@ -104,4 +112,4 @@ Chaos Insurgency
 
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/Textures/World/WorldObjects/Expanding/GlobalOccultCoalition.png)
 
-Global Occult Coalition **NEW!**
+Global Occult Coalition
