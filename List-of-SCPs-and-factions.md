@@ -18,7 +18,7 @@ SCP-529 (Josie the Half-Cat)
 
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP939.png)
 
-SCP-939 (With Many Voices) **NEW!**
+SCP-939 (With Many Voices)
 
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP1675.png)
 
@@ -87,6 +87,10 @@ SCP-3033 (1 and 2) (A Human Weapon)
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP762.png)
 
 SCP-762 (Immortal Iron Maiden)
+
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP1762.png)
+
+SCP-1762 (Where the Dragons Went) **NEW!**
 
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP2228.png)
 
