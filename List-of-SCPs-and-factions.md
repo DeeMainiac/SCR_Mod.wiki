@@ -36,6 +36,12 @@ SCP-5185 (fine spiders by dado)
 
 SCP-5893 (Ignitive Stygimolochs)
 
+# Biomes
+
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP610.png)
+
+SCP-610 (The Flesh That Hates) **NEW!**
+
 # Objects/Artifacts
 
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP113.png)
@@ -52,7 +58,7 @@ SCP-475 (Soap of a Pope)
 
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP1695.png)
 
-SCP-1695 (Circus Contraption) **NEW!**
+SCP-1695 (Circus Contraption)
 
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCPES019.png)
 
