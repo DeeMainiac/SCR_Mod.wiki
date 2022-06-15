@@ -36,11 +36,21 @@ SCP-5185 (fine spiders by dado)
 
 SCP-5893 (Ignitive Stygimolochs)
 
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP2371JP.png)
+
+SCP-2371-JP (Soytaurus) **NEW!**
+
+# Plants
+
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP4074.png)
+
+SCP-4074 (Sun Flower) **NEW!**
+
 # Biomes
 
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP610.png)
 
-SCP-610 (The Flesh That Hates) **NEW!**
+SCP-610 (The Flesh That Hates)
 
 # Objects/Artifacts
 
@@ -50,7 +60,7 @@ SCP-113 (The Gender-Switcher)
 
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP173.png)
 
-SCP-173 (The Sculpture - The Original) **NEW!**
+SCP-173 (The Sculpture - The Original)
 
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP475.png)
 
@@ -63,6 +73,10 @@ SCP-1695 (Circus Contraption)
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCPES019.png)
 
 SCP-ES-019 (Apocalyptic Headphones)
+
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP732J.png)
+
+SCP-732-J (Tiny Ceramic Seahorse) **NEW!**
 
 # Weapons
 
@@ -96,7 +110,7 @@ SCP-762 (Immortal Iron Maiden)
 
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP1762.png)
 
-SCP-1762 (Where the Dragons Went) **NEW!**
+SCP-1762 (Where the Dragons Went)
 
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP2228.png)
 
