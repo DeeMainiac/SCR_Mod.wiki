@@ -24,6 +24,11 @@ SCP-939 (With Many Voices)
 
 SCP-1675 (Goose Terminator)
 
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP2584.png)
+
+SCP-2584 (Loop Snakes) **NEW!**
+
+
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP3199.png)
 
 SCP-3199 (Humans, Refuted)
