@@ -71,6 +71,10 @@ SCP-173 (The Sculpture - The Original)
 
 SCP-475 (Soap of a Pope)
 
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP1577.png)
+
+SCP-1577 (Flare Gun) **NEW!**
+
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP1695.png)
 
 SCP-1695 (Circus Contraption)
