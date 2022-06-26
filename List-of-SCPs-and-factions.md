@@ -75,10 +75,6 @@ SCP-475 (Soap of a Pope)
 
 SCP-1577 (Flare Gun) **NEW!**
 
-![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP1695.png)
-
-SCP-1695 (Circus Contraption)
-
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCPES019.png)
 
 SCP-ES-019 (Apocalyptic Headphones)
@@ -116,6 +112,10 @@ SCP-3033 (1 and 2) (A Human Weapon)
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP762.png)
 
 SCP-762 (Immortal Iron Maiden)
+
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP1695.png)
+
+SCP-1695 (Circus Contraption)
 
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP1762.png)
 
