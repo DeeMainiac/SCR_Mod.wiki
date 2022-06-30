@@ -16,6 +16,11 @@ SCP-250 (Most of an Allosaurus)
 
 SCP-529 (Josie the Half-Cat)
 
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP594.png)
+
+SCP-594 (Electric Sheep)
+
+
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP939.png)
 
 SCP-939 (With Many Voices)
@@ -26,8 +31,7 @@ SCP-1675 (Goose Terminator)
 
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP2584.png)
 
-SCP-2584 (Loop Snakes) **NEW!**
-
+SCP-2584 (Loop Snakes)
 
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP3199.png)
 
@@ -43,13 +47,13 @@ SCP-5893 (Ignitive Stygimolochs)
 
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP2371JP.png)
 
-SCP-2371-JP (Soytaurus) **NEW!**
+SCP-2371-JP (Soytaurus)
 
 # Plants
 
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP4074.png)
 
-SCP-4074 (Sun Flower) **NEW!**
+SCP-4074 (Sun Flower)
 
 # Biomes
 
@@ -71,9 +75,13 @@ SCP-173 (The Sculpture - The Original)
 
 SCP-475 (Soap of a Pope)
 
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP578.png)
+
+SCP-578 (Blood Opal)
+
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP1577.png)
 
-SCP-1577 (Flare Gun) **NEW!**
+SCP-1577 (Flare Gun)
 
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCPES019.png)
 
@@ -81,7 +89,7 @@ SCP-ES-019 (Apocalyptic Headphones)
 
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP732J.png)
 
-SCP-732-J (Tiny Ceramic Seahorse) **NEW!**
+SCP-732-J (Tiny Ceramic Seahorse)
 
 # Weapons
 
