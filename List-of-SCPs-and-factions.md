@@ -109,6 +109,11 @@ SCP-1905 (Dino Hunter Model 6)
 
 SCP-3118 (Lunch Gun)
 
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP095UA.png)
+
+SCP-095-UA (Crazy Bee)
+
+
 # Prosthetics/Implants
 
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP3033.png)
