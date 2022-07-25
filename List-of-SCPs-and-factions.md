@@ -122,6 +122,10 @@ SCP-3033 (1 and 2) (A Human Weapon)
 
 # Buildings/Furniture
 
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP043.png)
+
+SCP-043 (The Beatle)
+
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP762.png)
 
 SCP-762 (Immortal Iron Maiden)
@@ -149,6 +153,10 @@ SCP-262 (A Coat of Many Arms)
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP1797.png)
 
 SCP-1797 (Kitten Flu)
+
+# Traits
+
+SCP-011 (Sentient Civil War Memorial Statue)
 
 # Factions
 
