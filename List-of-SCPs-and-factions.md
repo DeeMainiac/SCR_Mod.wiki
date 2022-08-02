@@ -78,6 +78,10 @@ SCP-173 (The Sculpture - The Original)
 
 SCP-475 (Soap of a Pope)
 
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP500.png)
+
+SCP-500 (Panacea)
+
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP578.png)
 
 SCP-578 (Blood Opal)
