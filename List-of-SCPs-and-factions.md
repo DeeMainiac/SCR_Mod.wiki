@@ -8,6 +8,10 @@ SCP-111 (Dragon-Snails)
 
 SCP-131 (The "Eye Pods") 
 
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP160.png)
+
+SCP-160 (Predator Drone)
+
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP250.png)
 
 SCP-250 (Most of an Allosaurus)
