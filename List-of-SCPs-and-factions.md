@@ -68,6 +68,12 @@ SCP-4074 (Sun Flower)
 
 SCP-610 (The Flesh That Hates)
 
+# Foods
+
+![](https://rimworldwiki.com/images/6/65/Nutrient_paste_meal.png)
+
+SCP-666 1/2-J (The Roaring Flames of Hell)
+
 # Objects/Artifacts
 
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP113.png)
