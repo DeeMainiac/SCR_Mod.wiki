@@ -108,6 +108,10 @@ SCP-578 (Blood Opal)
 
 SCP-1577 (Flare Gun)
 
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP2022.png)
+
+SCP-2022 (Sunlight Pills)
+
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCPES019.png)
 
 SCP-ES-019 (Apocalyptic Headphones)
