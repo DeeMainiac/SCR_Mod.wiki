@@ -64,7 +64,7 @@ Setting this value higher than 3 doesn't do anything yet.
 
 # Creatures & Pawns
 
-NOTE: Humanlike pawn-based SCPs are untested and I personally haven't done them yet. By default, they are imprisoned via the Vanilla imprisonment system. 
+NOTE: The only Humanlike pawn-based SCPs I've done are expressed in the forms of traits and Genes (BioTech DLC). By default, they are imprisoned via the Vanilla imprisonment system. At this time, they also don't show their containment procedures (a bug) so I recommend putting the containment procedures in the description, or just omit them entirely. I recommend putting the mod extension in still, because the game internally knows they're SCPs that way.
 
 Don't allow your SCPs to have the mental break ManhunterPermanent if its in your power to do so, as this prevents the player from picking the SCP up when they've been downed (this is a vanilla issue).
 
@@ -90,8 +90,6 @@ Your creature will need to use the custom think tree `SCR_SCPAI` in order to pro
 
 If you have a custom think tree already and don't want to use this one, I copied the vanilla animal think tree and replaced the "try to escape via digging" node(s) with a containment breach one for this mod. Check it out over [here.](https://github.com/DeeMainiac/SCR_Mod/blob/main/1.3/Defs/ThinkTreeDefs/SCR_SCPAI.xml)
 
-
-
 # Artifacts, Weapons, Clothing, etc (everything else really)
 
 These need `thingCategories` to ensure they can be added to containment devices. Here's a few categories that I hope are self-explanatory:
@@ -109,3 +107,8 @@ Here's how they're used in the thing's ThingDef:
 
 You can find the rest of them in [ThingCategories,](https://github.com/DeeMainiac/SCR_Mod/blob/main/1.3/Defs/ThingCategoryDefs/ThingCategories.xml) but there really aren't many other relevant ones there.
 
+If you'd like your SCPs to be traded by traders that exclusively buy/sell SCPs, you'll need the `SCP` TradeTag, used like this:
+
+     <tradeTags>
+       <li>SCP</li>
+     </tradeTags>
