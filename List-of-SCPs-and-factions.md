@@ -24,6 +24,10 @@ SCP-529 (Josie the Half-Cat)
 
 SCP-594 (Electric Sheep)
 
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP745.png)
+
+SCP-745 (The Headlights)
+
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP848.png)
 
 SCP-848 (Interdimensional Spider Web)
