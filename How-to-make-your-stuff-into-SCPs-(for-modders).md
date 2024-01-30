@@ -107,6 +107,8 @@ Here's how they're used in the thing's ThingDef:
 
 You can find the rest of them in [ThingCategories,](https://github.com/DeeMainiac/SCR_Mod/blob/main/1.3/Defs/ThingCategoryDefs/ThingCategories.xml) but there really aren't many other relevant ones there.
 
+# Trade Tags
+
 If you'd like your SCPs to be traded by traders that exclusively buy/sell SCPs, you'll need the `SCP` TradeTag, used like this:
 
      <tradeTags>
