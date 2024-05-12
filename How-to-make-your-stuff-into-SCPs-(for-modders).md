@@ -114,3 +114,35 @@ If you'd like your SCPs to be traded by traders that exclusively buy/sell SCPs, 
      <tradeTags>
        <li>SCP</li>
      </tradeTags>
+
+# Anomaly DLC
+
+Anomaly added an Entity Codex, a perfect place to display SCPs you've encountered. Here's what it might look like: 
+
+![](https://github.com/DeeMainiac/SCR_Mod/blob/b58e63edd7fbfa0e07341f9b78b4aeb3d42f853c/.github/WikiImages/EntityCodexEx.png)
+
+To add an SCP to the Entity Codex, you'll need to make an EntityCodexEntryDef similar to the SCP-3199 one:
+
+      <EntityCodexEntryDef>
+    <defName>SCR_SCP3199R</defName>
+    <label>SCP-3199</label>
+    <category>SCR_SCP</category>
+    <useDescriptionFrom>SCR_SCP3199R</useDescriptionFrom>
+    <uiIconPath>Things/Pawn/Animal/SCR_SCP3199/SCR_SCP3199_east</uiIconPath>
+    <startDiscovered>true</startDiscovered>
+    <allowDiscoveryWhileMapGenerating>true</allowDiscoveryWhileMapGenerating>
+    <orderInCategory>3199</orderInCategory>
+    <linkedThings>
+      <li>SCR_SCP3199R</li>
+	  <li>SCR_SCP3199Egg</li>
+    </linkedThings>
+      </EntityCodexEntryDef>
+
+You'll need to make a silhouette for an undiscovered and discovered version. The undiscovered sprite is whatever the `<uiIconPath>` is, plus `_Silhouette`. You can't have the two sprites in different locations. So for example, SCP-3199's silhouette filename is `SCR_SCP3199_east_Silhouette.png`. RimWorld will at least warn you about this.
+
+Make sure the `<category>` is `SCR_SCP`, and the `<orderInCategory>` is the SCP's number. If the SCP isn't a standard one (i.e., a Joke, neutralized, or foreign language one), I'd still use the number listed. If it doesn't have an SCP designation, I'd put it at the start or end. I think the value can go up to 99,999.
+
+You can also write a custom description using `<description>` instead of `<useDescriptionFrom>`
+
+Finally, if you want the SCP to be containable with the Anomaly holding platform, you need the `CompProperties_HoldingPlatformTarget` comp and the `CompProperties_AttachPoints` comp. You'll have to manually figure out the attach points in game. There's also the `MinimumContainmentStrength` value in `<statBases>` you'll need if you want to increase the minimum containment strength required for containing it in Anomaly's system. I'm not using that value, so only set it if you want to put them in the holding platform.
+ Again, [SCP-3199.](https://github.com/DeeMainiac/SCR_Mod/blob/main/1.3/Defs/ThingDefs_Races/Races_SCP3199.xml) is a good example.
