@@ -16,6 +16,10 @@ SCP-160 (Predator Drone)
 
 SCP-250 (Most of an Allosaurus)
 
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP422.png)
+
+SCP-422 (Patchwork Beast)
+
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP529.png)
 
 SCP-529 (Josie the Half-Cat)
@@ -117,6 +121,10 @@ SCP-1577 (Flare Gun)
 SCP-1689 (Bag of Holding Potatoes)
 
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP2022.png)
+
+SCP-1970 (Little Men in the Television)
+
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP1970.png)
 
 SCP-2022 (Sunlight Pills)
 
