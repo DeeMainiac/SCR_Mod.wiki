@@ -88,7 +88,7 @@ SCP-610 (The Flesh That Hates)
 
 ![](https://rimworldwiki.com/images/6/65/Nutrient_paste_meal.png)
 
-SCP-666 1/2-J (The Roaring Flames of Hell)
+SCP-666 ½-J (The Roaring Flames of Hell)
 
 # Objects/Artifacts
 
