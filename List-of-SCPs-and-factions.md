@@ -60,6 +60,14 @@ SCP-2845 (THE DEER)
 
 SCP-3199 (Humans, Refuted)
 
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP-4155.png)
+
+SCP-4155 (Soft Serve Kittens)
+
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP5133.png)
+
+SCP-5133 (Fruit Frogs)
+
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP5185.png)
 
 SCP-5185 (fine spiders by dado)
@@ -86,9 +94,21 @@ SCP-610 (The Flesh That Hates)
 
 # Foods
 
-![](https://rimworldwiki.com/images/6/65/Nutrient_paste_meal.png)
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP123J.png)
+
+SCP-123-J (Amazing Butter-like Substance)
+
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/Textures/UI/Icons/Icons/SCP666HalfJ.png)
 
 SCP-666 ½-J (The Roaring Flames of Hell)
+
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP1079.png)
+
+SCP-1079 (Dr. Wondertainment's Bubblebath Bonbons)
+
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/Textures/Things/Item/Resource/SCR_SCP2471.png)
+
+SCP-2471 (That's the way the cookie crumbles.)
 
 # Objects/Artifacts
 
@@ -167,6 +187,10 @@ SCP-3033 (1 and 2) (A Human Weapon)
 
 # Buildings/Furniture
 
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP019.png)
+
+SCP-019 (Monster Pot)
+
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP043.png)
 
 SCP-043 (The Beatle)
@@ -188,6 +212,10 @@ SCP-1762 (Where the Dragons Went)
 SCP-2228 (Foundation Playsets)
 
 # Clothing/Equipment
+
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP154.png)
+
+SCP-154 (Offensive Bracelets)
 
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP262.png)
 
