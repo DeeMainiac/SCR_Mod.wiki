@@ -28,6 +28,10 @@ SCP-529 (Josie the Half-Cat)
 
 SCP-594 (Electric Sheep)
 
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP682CU.png)
+
+SCP-682-CU (Cutest Ickle Lizard)
+
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP745.png)
 
 SCP-745 (The Headlights)
@@ -59,6 +63,10 @@ SCP-2845 (THE DEER)
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP3199.png)
 
 SCP-3199 (Humans, Refuted)
+
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP3465.png)
+
+SCP-3465 (Better Safe than Sorry)
 
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP-4155.png)
 
@@ -111,6 +119,10 @@ SCP-1079 (Dr. Wondertainment's Bubblebath Bonbons)
 SCP-2471 (That's the way the cookie crumbles.)
 
 # Objects/Artifacts
+
+![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP065J.png)
+
+SCP-065-J (Singing Cacti Amigos)
 
 ![](https://github.com/DeeMainiac/SCR_Mod/blob/main/.github/WikiImages/SCP113.png)
 
