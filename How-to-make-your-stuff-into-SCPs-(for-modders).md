@@ -117,13 +117,18 @@ If you'd like your SCPs to be traded by traders that exclusively buy/sell SCPs, 
 
 (1.6) There are several trade tags, and they each do something different.
 
-<li>PetSmarter</li>, for SCPs that can be anomalous pets
-<li>SCPAnimal</li>, for more dangerous SCPs that are pawns, and you probably couldn't buy them at the store
-<li>SCPWeapon</li>, for weapons that are SCPs
-<li>SCPBuilding</li>, for buildings that are SCPs
-<li>SCPArtifact</li>, for SCPs that can be considered artifacts
+`<li>PetSmarter</li>, for SCPs that can be anomalous pets`
 
-1.5 and earlier had the <li>SCP</li> tag, but that's been phased out due to bugs.
+`<li>SCPAnimal</li>, for more dangerous SCPs that you probably couldn't buy at the pet store`
+
+`<li>SCPWeapon</li>, for weapons that are SCPs`
+
+`<li>SCPBuilding</li>, for buildings that are SCPs`
+
+`<li>SCPArtifact</li>, for SCPs that can be considered artifacts`
+
+
+1.5 and earlier had the SCP tag, but that's been phased out due to bugs.
 
 # Anomaly DLC
 
